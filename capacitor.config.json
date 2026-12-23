@@ -1,0 +1,8 @@
+{
+  "appId": "com.habitkit.tracker",
+  "appName": "HabitKit",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#050506"
+  }
+}
